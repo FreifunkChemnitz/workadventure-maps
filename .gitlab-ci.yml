@@ -1,0 +1,17 @@
+image: alpine:latest
+
+pages:
+  stage: deploy
+  script:
+    - mkdir .public
+    - cp -r * .public
+    - mv .public public
+    - find public -type f -regex '.*\.\(htm\|html\|txt\|text\|js\|json\|md\|css\)$' -exec gzip -f -k -9 {} \;
+    - apk update
+    - apk add brotli
+    - find public -type f -regex '.*\.\(htm\|html\|txt\|text\|js\|json\|md\|css\)$' -exec brotli -f -k -9 {} \;
+  artifacts:
+    paths:
+      - public
+    expire_in: 1 hour
+
