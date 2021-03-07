@@ -1,14 +1,15 @@
-image: alpine:latest
+image: debian:sid
 
 pages:
   stage: deploy
   script:
+    - apt-get update
+    - apt-get -y install brotli krita
     - mkdir .public
     - cp -r * .public
     - mv .public public
+    - find public -type f -name '*.kra' -exec krita --export --export-filename '{}'.png '{}' \;
     - find public -type f -regex '.*\.\(htm\|html\|txt\|text\|js\|json\|md\|css\)$' -exec gzip -f -k -9 {} \;
-    - apk update
-    - apk add brotli
     - find public -type f -regex '.*\.\(htm\|html\|txt\|text\|js\|json\|md\|css\)$' -exec brotli -f -k -9 {} \;
   artifacts:
     paths:
