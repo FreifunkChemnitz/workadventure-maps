@@ -50,7 +50,7 @@
                 {
                  "name":"exitUrl",
                  "type":"string",
-                 "value":"\/_\/global\/maps.live.linux-tage.de\/maps\/ZHSG\/EG.json#start_live_FFC"
+                 "value":"\/_\/global\/chemnitzer.linux-tage.de\/2021\/media\/workadventure\/maps\/ZHSG\/EG.json#start_live_FFC"
                 }],
          "type":"tilelayer",
          "visible":true,
