@@ -43,6 +43,26 @@
                  "name":"exitUrl",
                  "type":"string",
                  "value":"world:\/\/lobby\/chaoszone.json#start_ffc"
+                }, 
+                {
+                 "name":"mapCopyright",
+                 "type":"string",
+                 "value":"Freifunk Chemnitz"
+                }, 
+                {
+                 "name":"mapDescription",
+                 "type":"string",
+                 "value":""
+                }, 
+                {
+                 "name":"mapLink",
+                 "type":"string",
+                 "value":"https:\/\/gitlab.com\/FreifunkChemnitz\/workadventure-maps"
+                }, 
+                {
+                 "name":"mapName",
+                 "type":"string",
+                 "value":"Freifunk Chemnitz B\u00fcro"
                 }],
          "type":"tilelayer",
          "visible":true,
@@ -226,6 +246,12 @@
          "imagewidth":256,
          "margin":0,
          "name":"Floors_only_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":240,
          "tileheight":32,
@@ -239,6 +265,12 @@
          "imagewidth":672,
          "margin":0,
          "name":"Colored_ceilings_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":336,
          "tileheight":32,
@@ -252,6 +284,12 @@
          "imagewidth":1280,
          "margin":0,
          "name":"Tilesets_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":2320,
          "tileheight":32,
@@ -275,6 +313,12 @@
          "imagewidth":704,
          "margin":0,
          "name":"Office_interiors_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":528,
          "tileheight":32,
@@ -288,6 +332,12 @@
          "imagewidth":512,
          "margin":0,
          "name":"2_LivingRoom_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":432,
          "tileheight":32,
@@ -301,6 +351,12 @@
          "imagewidth":512,
          "margin":0,
          "name":"1_Generic_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":960,
          "tileheight":32,
@@ -314,6 +370,12 @@
          "imagewidth":512,
          "margin":0,
          "name":"5_Classroom_and_library_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":544,
          "tileheight":32,
@@ -327,6 +389,12 @@
          "imagewidth":512,
          "margin":0,
          "name":"12_Kitchen_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":784,
          "tileheight":32,
@@ -340,6 +408,12 @@
          "imagewidth":512,
          "margin":0,
          "name":"14_Basement_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":784,
          "tileheight":32,
@@ -353,6 +427,12 @@
          "imagewidth":512,
          "margin":0,
          "name":"6_Music_and_sport_32x32",
+         "properties":[
+                {
+                 "name":"tilesetCopyright",
+                 "type":"string",
+                 "value":"https:\/\/limezu.itch.io\/"
+                }],
          "spacing":0,
          "tilecount":320,
          "tileheight":32,
