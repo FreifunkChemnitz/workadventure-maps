@@ -43,26 +43,6 @@
                  "name":"exitUrl",
                  "type":"string",
                  "value":"world:\/\/lobby\/chaoszone.json#start_ffc"
-                }, 
-                {
-                 "name":"mapCopyright",
-                 "type":"string",
-                 "value":"Freifunk Chemnitz"
-                }, 
-                {
-                 "name":"mapDescription",
-                 "type":"string",
-                 "value":""
-                }, 
-                {
-                 "name":"mapLink",
-                 "type":"string",
-                 "value":"https:\/\/gitlab.com\/FreifunkChemnitz\/workadventure-maps"
-                }, 
-                {
-                 "name":"mapName",
-                 "type":"string",
-                 "value":"Freifunk Chemnitz B\u00fcro"
                 }],
          "type":"tilelayer",
          "visible":true,
@@ -241,7 +221,7 @@
          "name":"vordergrund",
          "opacity":1,
          "type":"tilelayer",
-         "visible":true,
+         "visible":false,
          "width":14,
          "x":0,
          "y":0
@@ -249,6 +229,27 @@
  "nextlayerid":26,
  "nextobjectid":1,
  "orientation":"orthogonal",
+ "properties":[
+        {
+         "name":"mapCopyright",
+         "type":"string",
+         "value":"Freifunk Chemnitz"
+        }, 
+        {
+         "name":"mapDescription",
+         "type":"string",
+         "value":"Freifunk Chemnitz B\u00fcro"
+        }, 
+        {
+         "name":"mapLink",
+         "type":"string",
+         "value":"https:\/\/gitlab.com\/FreifunkChemnitz\/workadventure-maps"
+        }, 
+        {
+         "name":"mapName",
+         "type":"string",
+         "value":"Freifunk Chemnitz"
+        }],
  "renderorder":"right-down",
  "tiledversion":"1.7.2",
  "tileheight":32,

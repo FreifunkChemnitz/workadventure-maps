@@ -4,7 +4,8 @@
   <export target="main.json" format="json"/>
  </editorsettings>
  <properties>
-  <property name="mapCopyright" value=""/>
+  <property name="mapCopyright" value="Freifunk Chemnitz"/>
+  <property name="mapDescription" value="Freifunk Chemnitz Büro"/>
   <property name="mapLink" value="https://gitlab.com/FreifunkChemnitz/workadventure-maps"/>
   <property name="mapName" value="Freifunk Chemnitz"/>
  </properties>
@@ -113,6 +114,9 @@
 </data>
  </layer>
  <layer id="19" name="exit" width="14" height="14">
+  <properties>
+   <property name="exitUrl" value="world://lobby/chaoszone.json#start_ffc"/>
+  </properties>
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
@@ -130,8 +134,11 @@
 0,0,0,0,0,0,0,0,0,0,0,0,0,0
 </data>
  </layer>
- <layer id="12" name="jitsi-zone" width="14" height="14" opacity="0.31">
+ <layer id="12" name="groupcall-zone" width="14" height="14" opacity="0.31">
   <properties>
+   <property name="bbbRoom" value="bbb://ffc/freifunk-chemnitz"/>
+   <property name="bbbTrigger" value="onaction"/>
+   <property name="bbbTriggerMessage" value="press SPACE to enter the bbb room"/>
    <property name="silent" type="bool" value="true"/>
   </properties>
   <data encoding="csv">
