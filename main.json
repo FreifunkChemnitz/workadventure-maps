@@ -42,7 +42,7 @@
                 {
                  "name":"exitUrl",
                  "type":"string",
-                 "value":"\/_\/global\/maps.live.linux-tage.de\/maps\/ZHSG\/EG.json#start_live_FFC"
+                 "value":"world:\/\/lobby\/chaoszone.json#start_ffc"
                 }],
          "type":"tilelayer",
          "visible":true,
@@ -57,16 +57,6 @@
          "name":"jitsi-zone",
          "opacity":0.31,
          "properties":[
-                {
-                 "name":"openWebsite",
-                 "type":"string",
-                 "value":"https:\/\/chemnitzer.linux-tage.de\/2021\/programm\/beitrag\/141"
-                }, 
-                {
-                 "name":"openWebsitePolicy",
-                 "type":"string",
-                 "value":"camera; microphone"
-                }, 
                 {
                  "name":"silent",
                  "type":"bool",
