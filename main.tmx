@@ -339,7 +339,7 @@
 </data>
  </layer>
  <objectgroup id="7" name="floorLayer"/>
- <layer id="18" name="vordergrund" width="14" height="14" visible="0">
+ <layer id="18" name="vordergrund" width="14" height="14">
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
