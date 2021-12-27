@@ -60,7 +60,7 @@
                 {
                  "name":"bbbRoom",
                  "type":"string",
-                 "value":"bbb:\/\/ffc\/freifunk-chemnitz"
+                 "value":"bbb:\/\/freifunk-chemnitz"
                 }, 
                 {
                  "name":"bbbTrigger",
@@ -221,7 +221,7 @@
          "name":"vordergrund",
          "opacity":1,
          "type":"tilelayer",
-         "visible":false,
+         "visible":true,
          "width":14,
          "x":0,
          "y":0
