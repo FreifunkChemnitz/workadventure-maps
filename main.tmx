@@ -115,7 +115,7 @@
  </layer>
  <layer id="19" name="exit" width="14" height="14">
   <properties>
-   <property name="exitUrl" value="world://lobby/chaoszone.json#start_ffc"/>
+   <property name="exitUrl" value="world://chch/chch/a102_2OG.json#start_ffc"/>
   </properties>
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,

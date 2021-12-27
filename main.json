@@ -42,7 +42,7 @@
                 {
                  "name":"exitUrl",
                  "type":"string",
-                 "value":"world:\/\/lobby\/chaoszone.json#start_ffc"
+                 "value":"world:\/\/chch\/chch\/a102_2OG.json#start_ffc"
                 }],
          "type":"tilelayer",
          "visible":true,
