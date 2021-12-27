@@ -3,6 +3,11 @@
  <editorsettings>
   <export target="main.json" format="json"/>
  </editorsettings>
+ <properties>
+  <property name="mapCopyright" value=""/>
+  <property name="mapLink" value="https://gitlab.com/FreifunkChemnitz/workadventure-maps"/>
+  <property name="mapName" value="Freifunk Chemnitz"/>
+ </properties>
  <tileset firstgid="1" name="Floors_only_32x32" tilewidth="32" tileheight="32" tilecount="240" columns="8">
   <properties>
    <property name="tilesetCopyright" value="https://limezu.itch.io/"/>
@@ -108,13 +113,6 @@
 </data>
  </layer>
  <layer id="19" name="exit" width="14" height="14">
-  <properties>
-   <property name="exitUrl" value="world://lobby/chaoszone.json#start_ffc"/>
-   <property name="mapCopyright" value="Freifunk Chemnitz"/>
-   <property name="mapDescription" value=""/>
-   <property name="mapLink" value="https://gitlab.com/FreifunkChemnitz/workadventure-maps"/>
-   <property name="mapName" value="Freifunk Chemnitz Büro"/>
-  </properties>
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
