@@ -74,7 +74,9 @@
   </properties>
   <image source="tiles/Modern_Interiors/1_Interiors/32x32/Theme_Sorter_32x32/6_Music_and_sport_32x32.png" width="512" height="640"/>
  </tileset>
- <tileset firstgid="7249" source="tiles/events/clt2022_tileset.tsx"/>
+ <tileset firstgid="7249" name="clt2022_tileset" tilewidth="32" tileheight="32" tilecount="1176" columns="49">
+  <image source="tiles/events/clt2022_tileset.png" width="1568" height="768"/>
+ </tileset>
  <layer id="9" name="collides" width="14" height="14" opacity="0.95">
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,

@@ -455,8 +455,17 @@
          "tilewidth":32
         }, 
         {
+         "columns":49,
          "firstgid":7249,
-         "source":"tiles\/events\/clt2022_tileset.tsx"
+         "image":"tiles\/events\/clt2022_tileset.png",
+         "imageheight":768,
+         "imagewidth":1568,
+         "margin":0,
+         "name":"clt2022_tileset",
+         "spacing":0,
+         "tilecount":1176,
+         "tileheight":32,
+         "tilewidth":32
         }],
  "tilewidth":32,
  "type":"map",
