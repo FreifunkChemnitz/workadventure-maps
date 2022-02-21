@@ -142,7 +142,7 @@
    <property name="bbbRoom" value="bbb://ffc/freifunk-chemnitz"/>
    <property name="bbbTrigger" value="onaction"/>
    <property name="bbbTriggerMessage" value="press SPACE to enter the bbb room"/>
-   <property name="silent" type="bool" value="true"/>
+   <property name="silent" type="bool" value="false"/>
   </properties>
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
