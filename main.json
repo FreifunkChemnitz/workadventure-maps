@@ -58,27 +58,22 @@
          "opacity":0.31,
          "properties":[
                 {
-                 "name":"bbbRoom",
-                 "type":"string",
-                 "value":"bbb:\/\/ffc\/freifunk-chemnitz"
-                }, 
-                {
-                 "name":"bbbTrigger",
+                 "name":"jitsiTrigger",
                  "type":"string",
                  "value":"onaction"
                 }, 
                 {
-                 "name":"bbbTriggerMessage",
+                 "name":"jitsiUrl",
                  "type":"string",
-                 "value":"press SPACE to enter the bbb room"
+                 "value":"jitsi.live.linux-tage.de\/global-clt22-live-ffc"
                 }, 
                 {
                  "name":"silent",
                  "type":"bool",
-                 "value":false
+                 "value":true
                 }],
          "type":"tilelayer",
-         "visible":false,
+         "visible":true,
          "width":14,
          "x":0,
          "y":0

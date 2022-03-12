@@ -137,12 +137,11 @@
 0,0,0,0,0,0,0,0,0,0,0,0,0,0
 </data>
  </layer>
- <layer id="12" name="groupcall-zone" width="14" height="14" visible="0" opacity="0.31">
+ <layer id="12" name="groupcall-zone" width="14" height="14" opacity="0.31">
   <properties>
-   <property name="bbbRoom" value="bbb://ffc/freifunk-chemnitz"/>
-   <property name="bbbTrigger" value="onaction"/>
-   <property name="bbbTriggerMessage" value="press SPACE to enter the bbb room"/>
-   <property name="silent" type="bool" value="false"/>
+   <property name="jitsiTrigger" value="onaction"/>
+   <property name="jitsiUrl" value="jitsi.live.linux-tage.de/global-clt22-live-ffc"/>
+   <property name="silent" type="bool" value="true"/>
   </properties>
   <data encoding="csv">
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,
